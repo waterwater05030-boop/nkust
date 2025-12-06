@@ -1,0 +1,18 @@
+# Large model files and checkpoints
+output_dir/
+model/model.safetensors
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Claude Code settings
+.claude/
+
+# Log files
+logs/
+
+# Cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
